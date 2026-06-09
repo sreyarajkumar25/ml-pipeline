@@ -1,0 +1,78 @@
+{
+  "model_name": "Decision Tree",
+  "timestamp": "20260609_140451",
+  "parameters": {
+    "max_depth": 3
+  },
+  "dataset_stats": {
+    "total_samples": 569,
+    "train_samples": 341,
+    "val_samples": 114,
+    "test_samples": 114,
+    "num_features": 30,
+    "train_class_distribution": {
+      "malignant": 127,
+      "benign": 214
+    },
+    "val_class_distribution": {
+      "malignant": 43,
+      "benign": 71
+    },
+    "test_class_distribution": {
+      "malignant": 42,
+      "benign": 72
+    }
+  },
+  "train_metrics": {
+    "accuracy": 0.9736070381231672,
+    "precision": 0.9680365296803652,
+    "recall": 0.9906542056074766,
+    "f1_score": 0.9792147806004619,
+    "roc_auc": 0.9892376186621531,
+    "confusion_matrix": [
+      [
+        120,
+        7
+      ],
+      [
+        2,
+        212
+      ]
+    ]
+  },
+  "val_metrics": {
+    "accuracy": 0.9385964912280702,
+    "precision": 0.9324324324324325,
+    "recall": 0.971830985915493,
+    "f1_score": 0.9517241379310345,
+    "roc_auc": 0.9240091713069112,
+    "confusion_matrix": [
+      [
+        38,
+        5
+      ],
+      [
+        2,
+        69
+      ]
+    ]
+  },
+  "test_metrics": {
+    "accuracy": 0.9385964912280702,
+    "precision": 0.9577464788732394,
+    "recall": 0.9444444444444444,
+    "f1_score": 0.951048951048951,
+    "roc_auc": 0.9546957671957671,
+    "confusion_matrix": [
+      [
+        39,
+        3
+      ],
+      [
+        4,
+        68
+      ]
+    ]
+  },
+  "execution_time_s": 0.0234
+}
